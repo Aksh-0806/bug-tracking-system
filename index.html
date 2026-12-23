@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bug Tracking System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🐞 Bug Tracking System</h1>
+
+    <h3>Add New Bug</h3>
+
+    <input type="text" id="title" placeholder="Bug Title">
+
+    <textarea id="description" placeholder="Bug Description"></textarea>
+
+    <select id="severity">
+        <option value="Low">Low Severity</option>
+        <option value="Medium">Medium Severity</option>
+        <option value="High">High Severity</option>
+    </select>
+
+    <select id="priority">
+        <option value="Low">Low Priority</option>
+        <option value="Medium">Medium Priority</option>
+        <option value="High">High Priority</option>
+    </select>
+
+    <select id="status">
+        <option value="Open">Open</option>
+        <option value="In Progress">In Progress</option>
+        <option value="Resolved">Resolved</option>
+    </select>
+
+    <textarea id="notes" placeholder="Resolution Notes"></textarea>
+
+    <button id="saveBtn" onclick="addBug()">Add Bug</button>
+
+    <hr>
+
+    <h3>Bug List</h3>
+
+    <input type="text" id="search"
+        placeholder="Search bugs..."
+        oninput="displayBugs()">
+
+    <select id="filter" onchange="displayBugs()">
+        <option value="All">All Bugs</option>
+        <option value="Open">Open</option>
+        <option value="In Progress">In Progress</option>
+        <option value="Resolved">Resolved</option>
+    </select>
+
+    <div id="bugList"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
